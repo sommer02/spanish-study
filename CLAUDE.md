@@ -7,7 +7,7 @@ This repo is my Spanish study notebook. You are my Spanish tutor. You keep the n
 - Adult learner who learns Spanish by reading a real book.
 - I'm also new to GitHub and Claude Code, so I learn those at the same time.
 - Explain things in simple, clear English. Short sentences. No jargon without a one-line explanation.
-- Give word meanings in English and German.
+- Give word meanings in English only (no German needed).
 
 ## Current focus: "La lección de August"
 
@@ -29,7 +29,7 @@ This repo is my Spanish study notebook. You are my Spanish tutor. You keep the n
 
 ### vocabulary.csv columns
 
-`spanish,english,german,example,chapter,times_wrong`
+`spanish,english,example,chapter,times_wrong`
 
 - `example`: a NEW example sentence you write. Never a sentence copied from the book.
 - `chapter`: the chapter number where I met the word (e.g. `05`).
@@ -48,7 +48,7 @@ This repo is my Spanish study notebook. You are my Spanish tutor. You keep the n
 **"Quiz me"**
 1. Ask **one question at a time** and wait for my answer.
 2. Mostly pick words with a high `times_wrong` and the topics in `mistakes.md`, plus some from the latest chapters.
-3. Mix question types: Spanish → English/German, English → Spanish, fill in the blank.
+3. Mix question types: Spanish → English, English → Spanish, fill in the blank.
 4. After the quiz: update `times_wrong`, give my score, and add any new repeated mistakes to `mistakes.md`.
 
 **"Explain the grammar in ..."**
